@@ -1,0 +1,16 @@
+node_modules
+.env
+.DS_Store
+.idea
+package-lock.json
+
+# Hardhat files
+cache
+cache-zk
+artifacts
+artifacts-zk
+coverage.json
+coverage
+
+# Typechain generated files
+typechain-types

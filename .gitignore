@@ -1,0 +1,24 @@
+node_modules
+.env
+
+.vscode
+.idea
+
+# Hardhat files
+/cache
+/artifacts
+/cache-zk
+/artifacts-zk
+/deployments-zk
+
+# TypeChain files
+/typechain
+/typechain-types
+
+# solidity-coverage files
+/coverage
+/coverage.json
+.DS_Store
+*/.DS_Store
+vars.txt
+.openzeppelin
